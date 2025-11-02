@@ -18,7 +18,7 @@ jobs:
         uses: peter-evans/repository-dispatch@v2
         with:
           token: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
-          repository: org/repo-b
+          repository: NeeharikaRN/Guided-UC-5-Repo-B
           event-type: build-trigger
           client-payload: |
             {
